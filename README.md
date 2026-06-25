@@ -68,7 +68,11 @@ email-spam-detector/
    ```bash
    streamlit run app.py
    ```
-
+5.**OPEN IN YOUR BROWSER**
+  once the server starts,open:
+   http://localhost:8501
+The Email Spam Detection dashboard will be available locally in your browser for real-time spam analysis and prediction.
+      
 ---
 
 ## 🧠 Machine Learning Pipeline
@@ -82,3 +86,35 @@ Linear Shield utilizes a classic, high-performance text classification pipeline:
 6. **Lemmatization**: Reduces words to their base dictionary forms (e.g., *suspends, suspending, suspended* → *suspend*).
 7. **TF-IDF Vectorization**: Transforms the clean word tokens into a term frequency-inverse document frequency matrix.
 8. **Multinomial Naive Bayes Classification**: Performs probabilistic classification to output a spam/ham probability and class prediction.
+9. **How to Run the Project Locally**
+
+1. Clone the Repository
+
+git clone <repository-url>
+cd emailspam
+
+2. Install Dependencies
+
+Install all required packages from the requirements file:
+
+pip install -r requirements.txt
+
+3. Train the Machine Learning Model
+
+Run the training script to preprocess the dataset and generate the serialized model files (model.pkl and vectorizer.pkl):
+
+python train_model.py
+
+4. Launch the Application
+
+Start the Streamlit web application:
+
+streamlit run app.py
+
+5. Open in Your Browser
+
+Once the server starts, open:
+
+http://localhost:8501
+
+The Email Spam Detection dashboard will be available locally in your browser for real-time spam analysis and predictio
