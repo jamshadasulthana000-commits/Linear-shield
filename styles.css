@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+/* Global Font Override */
+html, body, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+    background-color: #07070C !important;
+    color: #F7F8F8 !important;
+}
+
+/* Hide Streamlit default decorations */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {background-color: transparent !important;}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: #0C0C14 !important;
+    border-right: 1px solid rgba(94, 106, 210, 0.12) !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] {
+    color: #A5A5B2;
+}
+
+/* Glassmorphism Cards */
+.linear-card {
+    background: rgba(19, 19, 31, 0.5) !important;
+    backdrop-filter: blur(16px) saturate(120%);
+    -webkit-backdrop-filter: blur(16px) saturate(120%);
+    border: 1px solid rgba(94, 106, 210, 0.15) !important;
+    border-radius: 12px !important;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+    transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.linear-card:hover {
+    border-color: rgba(94, 106, 210, 0.35) !important;
+    box-shadow: 0 12px 40px 0 rgba(94, 106, 210, 0.08);
+    transform: translateY(-2px);
+}
+
+/* Purple Accent Headings */
+.gradient-text {
+    background: linear-gradient(135deg, #F7F8F8 0%, #A5A5B2 50%, #5E6AD2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.purple-glow {
+    text-shadow: 0 0 15px rgba(94, 106, 210, 0.4);
+}
+
+/* Custom Buttons - Linear Style */
+.stButton>button {
+    background: linear-gradient(180deg, #5E6AD2 0%, #4B55B3 100%) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    padding: 0.6rem 1.5rem !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    transition: all 0.2s ease-in-out !important;
+    box-shadow: 0 4px 12px rgba(94, 106, 210, 0.2) !important;
+    width: 100%;
+}
+
+.stButton>button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 20px rgba(94, 106, 210, 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+}
+
+.stButton>button:active {
+    transform: translateY(1px) !important;
+    box-shadow: 0 2px 8px rgba(94, 106, 210, 0.2) !important;
+}
+
+/* Input Fields styling */
+[data-testid="stTextArea"] textarea {
+    background-color: #0E0E18 !important;
+    border: 1px solid rgba(94, 106, 210, 0.15) !important;
+    border-radius: 8px !important;
+    color: #F7F8F8 !important;
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+    transition: border-color 0.2s ease !important;
+}
+
+[data-testid="stTextArea"] textarea:focus {
+    border-color: #5E6AD2 !important;
+    box-shadow: 0 0 0 2px rgba(94, 106, 210, 0.2) !important;
+}
+
+/* Drag & Drop File Upload Box */
+[data-testid="stFileUploader"] {
+    background-color: rgba(19, 19, 31, 0.3) !important;
+    border: 1px dashed rgba(94, 106, 210, 0.3) !important;
+    border-radius: 10px !important;
+    padding: 1.5rem !important;
+}
+
+/* Custom Tabs Design */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+    background-color: #0E0E18;
+    padding: 6px;
+    border-radius: 10px;
+    border: 1px solid rgba(94, 106, 210, 0.1);
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 40px;
+    white-space: pre-wrap;
+    background-color: transparent !important;
+    border-radius: 6px;
+    color: #A5A5B2 !important;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border: none !important;
+    padding: 0 16px !important;
+}
+
+.stTabs [data-baseweb="tab"][aria-selected="true"] {
+    background-color: rgba(94, 106, 210, 0.15) !important;
+    color: #F7F8F8 !important;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Status Badges */
+.badge {
+    padding: 0.35em 0.65em;
+    font-size: 0.85em;
+    font-weight: 700;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+.badge-spam {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #EF4444;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+.badge-safe {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: #10B981;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+/* Threat Word Highlighter */
+.threat-highlight {
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: help;
+}
+.threat-high {
+    background-color: rgba(239, 68, 68, 0.25);
+    color: #F87171;
+    border-bottom: 2px solid #EF4444;
+}
+.threat-medium {
+    background-color: rgba(245, 158, 11, 0.25);
+    color: #FBBF24;
+    border-bottom: 2px solid #F59E0B;
+}
+.threat-low {
+    background-color: rgba(59, 130, 246, 0.25);
+    color: #60A5FA;
+    border-bottom: 2px solid #3B82F6;
+}
+
+/* NLP Explainability Step-by-Step Flow */
+.explain-step-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+}
+.explain-step {
+    border-left: 3px solid #5E6AD2;
+    padding-left: 16px;
+    margin-bottom: 12px;
+}
+.explain-step-title {
+    font-weight: 700;
+    color: #F7F8F8;
+    margin-bottom: 4px;
+    font-size: 0.95rem;
+}
+.explain-step-desc {
+    color: #A5A5B2;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+.explain-step-content {
+    background: #0E0E18;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.85rem;
+    color: #E2E8F0;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+/* Threat severity scale colors */
+.risk-meter-container {
+    background: #1A1A2E;
+    border-radius: 8px;
+    height: 12px;
+    width: 100%;
+    margin: 10px 0;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+.risk-meter-fill {
+    height: 100%;
+    border-radius: 8px;
+    transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Metric KPI Styling */
+.metric-kpi-card {
+    text-align: center;
+    background: rgba(19, 19, 31, 0.4);
+    border: 1px solid rgba(94, 106, 210, 0.1);
+    border-radius: 10px;
+    padding: 1rem;
+    transition: border-color 0.2s ease;
+}
+.metric-kpi-card:hover {
+    border-color: rgba(94, 106, 210, 0.25);
+}
+.metric-kpi-val {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #F7F8F8;
+    margin-bottom: 4px;
+    background: linear-gradient(180deg, #FFF 0%, #CCC 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.metric-kpi-label {
+    font-size: 0.75rem;
+    color: #A5A5B2;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+}
+
+/* Metadata Tag Styling */
+.meta-tag {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+.meta-tag-value {
+    font-weight: 700;
+    color: #5E6AD2;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #07070C;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(94, 106, 210, 0.2);
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(94, 106, 210, 0.4);
+}
